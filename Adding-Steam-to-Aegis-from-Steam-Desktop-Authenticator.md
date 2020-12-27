@@ -2,7 +2,7 @@ Hey, i had some problems adding Steam to Aegis, as i am using the Steam Desktop 
 
 First off you need to open your SDA (Steam Desktop Authenticator) file directory, and find the *.maFile inside maFiles folder (Open it with notepad) . In there you will see all the data you need like shared_secret and more. 
 
-Then create a new file name Steamguard-myConfig.json on your desktop(It has to be in json format), and copy-paste all the contents of the maFile into the new json file. 
+Then create a new file named Steamguard-myConfig.json on your desktop(It has to be in json format), and copy-paste all the contents of the maFile into the new json file. 
 
 Then connect your android phone to your pc and open the file directory and copy the file into the Downloads folder (Or any other you have access to on the phone). 
 
