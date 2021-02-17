@@ -1,4 +1,4 @@
-Hey, i had some problems adding Steam to Aegis, as i am using the Steam Desktop Authenticator App on my pc, and i do not have a rooted android device. So i though i would write this guide to help others!
+Hey, I had some problems adding Steam to Aegis, as I'm using the [Steam Desktop Authenticator](https://github.com/Jessecar96/SteamDesktopAuthenticator) App on my PC, and I do not have a rooted android device. So I though I would write this guide to help others!
 
 1. First off you need to open your SDA (Steam Desktop Authenticator) file directory, and find the *.maFile inside maFiles folder (Open it with notepad). In there you will see all the data you need like shared_secret and more. 
 
