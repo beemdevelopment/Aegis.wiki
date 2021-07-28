@@ -75,4 +75,4 @@ Q: Something went wrong! What do I do?
 
 Q: Something about this section is (confusing/could be improved/didn't work/locked me out of my account/etc.). Who wrote this guide? Can I contact them?
 
-> A: That would be [@ChanceHarrison](https://github.com/ChanceHarrison). If you have feedback relevant to this guide, you could potentially open an issue on the repo and mention/assign me on it to get my attention. If there is interest in automating this process or making it more robust, I'd be eager to hear about it. If you want to get in contact with me another way, I'm not sure how you might do that, actually...
+> A: That would be [@ChanceHarrison](https://github.com/ChanceHarrison). If you have feedback relevant to this guide, you could potentially open an issue on the repo and mention/assign me on it to get my attention. If there is interest in automating this process or making it more robust, I'd be eager to hear about it. You can also get in contact with me via Matrix (@chanceharrison:matrix.org).
