@@ -1,7 +1,14 @@
 Welcome to the Aegis wiki!
 
 # Partially supported authenticators
-## 1. Blizzard Authenticator
+
+## 1. Steam Guard Mobile Authenticator 
+
+See the dedicated wiki pages on:
+* [importing from Steam Desktop Authenticator](https://github.com/beemdevelopment/Aegis/wiki/Adding-Steam-to-Aegis-from-Steam-Desktop-Authenticator)
+* [using a Python library to make a new "authenticator" for use with Aegis (only?)](https://github.com/beemdevelopment/Aegis/wiki/Adding-Steam-to-Aegis-using-the-'steam'-Python-library)
+
+## 2. Blizzard Authenticator
 
 To enable support for Blizzard Authenticator keys in Aegis follow these steps:
 
