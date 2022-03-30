@@ -6,6 +6,7 @@ Welcome to the Aegis wiki!
 
 See the dedicated wiki pages on:
 * [importing from Steam Desktop Authenticator](https://github.com/beemdevelopment/Aegis/wiki/Adding-Steam-to-Aegis-from-Steam-Desktop-Authenticator)
+* [importing from steamguard-cli](https://github.com/beemdevelopment/Aegis/wiki/Adding-Steam-to-Aegis-from-steamguard-cli)
 * [using a Python library to make a new "authenticator" for use with Aegis (only?)](https://github.com/beemdevelopment/Aegis/wiki/Adding-Steam-to-Aegis-using-the-'steam'-Python-library)
 
 ## 2. Blizzard Authenticator
