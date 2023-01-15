@@ -45,7 +45,7 @@ Do you want to use Steam Guard in the Steam mobile app?
 > **Note**
 > If not, you may not be able to confirm trade offers (effectively preventing you from trading at all)
 
-### "Yes"
+### "(Yes) With the Steam app"
 
 If you want to use Steam Guard in the Steam mobile app as well, you will need to continue setup there. Leave your terminal open as we aren't quite done with it.
 
@@ -84,7 +84,7 @@ If it didn't work, it will probably look something like this:
 {'state': 0, 'authenticator_allowed': True, 'steamguard_scheme': 1, 'email_validated': True, 'allow_external_authenticator': False}
 ```
 
-### "No"
+### "(No) Without the Steam app"
 
 If you *don't* want to use Steam Guard in the Steam mobile app (and are okay with the implications of such), you can finalize the authenticator as follows:
 
