@@ -1,2 +1,2 @@
-Use `aegis2pass` from [select-pass-otp](https://github.com/Konfekt/select-pass-otp) to export an (encrypted) JSON database to [pass](https://www.passwordstore.org/).
+Use [pass-import](https://github.com/roddhjav/pass-import) (or [aegis2pass](https://gist.github.com/Konfekt/12157b236ae83037de35b144488a71e3)) to export an (encrypted) JSON database to [pass](https://www.passwordstore.org/).
 If you use the `rofi` or `dmenu` selector, then `select-secret.sh` from [select-pass-otp](https://github.com/Konfekt/select-pass-otp) provides a menu to paste or copy any password or OTP.
